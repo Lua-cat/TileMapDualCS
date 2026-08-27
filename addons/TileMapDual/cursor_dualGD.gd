@@ -1,5 +1,5 @@
 @icon('cursor_dual.svg')
-class_name CursorDual
+class_name CursorDualGD
 extends Sprite2D
 
 # TODO: instead of setting the target tilemap manually,

@@ -1,9 +1,9 @@
-[gd_scene load_steps=8 format=4 uid="uid://dh7ksbx6rd0tv"]
+[gd_scene format=4 uid="uid://dh7ksbx6rd0tv"]
 
 [ext_resource type="Material" uid="uid://cmbcfxlkxxnwq" path="res://addons/TileMapDual/ghost_material.tres" id="1_j0f6j"]
 [ext_resource type="Texture2D" uid="uid://hnouv6fvij2i" path="res://assets/tileset_grass_random.png" id="2_j8n8p"]
 [ext_resource type="Script" uid="uid://cjk8nronimk5r" path="res://addons/TileMapDual/tile_map_dual.gd" id="3_kgjs6"]
-[ext_resource type="Script" uid="uid://c6m630v880okx" path="res://addons/TileMapDual/cursor_dual.gd" id="4_j8n8p"]
+[ext_resource type="Script" uid="uid://c6m630v880okx" path="res://addons/TileMapDual/cursor_dualGD.gd" id="4_j8n8p"]
 [ext_resource type="Texture2D" uid="uid://cboyfp0fxdjd5" path="res://assets/cursor.svg" id="4_kgjs6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xvm5u"]

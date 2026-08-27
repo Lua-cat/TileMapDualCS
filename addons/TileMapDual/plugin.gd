@@ -62,7 +62,7 @@ func popup(title: String, message: String) -> void:
 
 
 ## Automatically generate terrains when the atlas is initialized.
-func autotile(_source_id: int, atlas: TileSetAtlasSource, tile_set: TileSet):
+func autotile(_source_id: int, atlas: TileSetAtlasSource, tile_set: TileSet)->void:
 	print_stack()
 	var urm: EditorUndoRedoManager = get_undo_redo()
 	urm.create_action(

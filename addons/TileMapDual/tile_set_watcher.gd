@@ -124,7 +124,7 @@ func _update_tileset() -> void:
 	if self.grid_shape != grid_shape:
 		self.grid_shape = grid_shape
 		_flag_tileset_reshaped = true
-	_update_tileset_atlases()
+	_update_tileset_atlases()	
 
 
 # TODO: detect automatic tile creation

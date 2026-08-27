@@ -1,11 +1,11 @@
-[gd_scene load_steps=11 format=4 uid="uid://cnwj4w1kw380s"]
+[gd_scene format=4 uid="uid://cnwj4w1kw380s"]
 
 [ext_resource type="Texture2D" uid="uid://cvw27ok6bgyxo" path="res://assets/tileset_sand.png" id="1_01gf2"]
 [ext_resource type="Material" uid="uid://cmbcfxlkxxnwq" path="res://addons/TileMapDual/ghost_material.tres" id="1_aokee"]
 [ext_resource type="Texture2D" uid="uid://cboyfp0fxdjd5" path="res://assets/cursor.svg" id="1_gf7xt"]
 [ext_resource type="Script" uid="uid://cjk8nronimk5r" path="res://addons/TileMapDual/tile_map_dual.gd" id="2_7gf43"]
 [ext_resource type="Texture2D" uid="uid://brh05u73qytuq" path="res://assets/tileset_grass.png" id="3_4oenq"]
-[ext_resource type="Script" uid="uid://c6m630v880okx" path="res://addons/TileMapDual/cursor_dual.gd" id="4_500re"]
+[ext_resource type="Script" uid="uid://c6m630v880okx" path="res://addons/TileMapDual/cursor_dualGD.gd" id="4_500re"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jli7n"]
 texture = ExtResource("1_01gf2")
